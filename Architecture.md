@@ -1,0 +1,1 @@
+![Synthea Architecture](https://github.com/synthetichealth/synthea/blob/gh-pages/images/architecture.png)
